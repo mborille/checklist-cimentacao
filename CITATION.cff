@@ -7,6 +7,7 @@ date-released: 2026-10-19
 doi: 10.6084/m9.figshare.34702281
 license: MIT
 repository-code: "https://github.com/mborille/checklist-cimentacao"
+url: "https://www.lentedecontatodental.poa.br/checklist-cimentacao/"
 authors:
   - family-names: Borille
     given-names: Marcelo Barboza
@@ -17,3 +18,18 @@ keywords:
   - checklist clínico
   - cronômetro
 abstract: "Roteiro de cimentação adesiva de lentes de contato dentais com cronômetro por etapa, em um único arquivo HTML que funciona sem internet."
+references:
+  - type: article
+    status: preprint
+    title: "Checklist de Cimentação: a configurable, local-first timer and workflow log for adhesive cementation"
+    authors:
+      - family-names: Borille
+        given-names: Marcelo Barboza
+        orcid: "https://orcid.org/0009-0000-5422-207X"
+    year: 2026
+    doi: 10.5281/zenodo.25636531
+    url: "https://doi.org/10.5281/zenodo.25636531"
+    publisher:
+      name: Zenodo
+    license: CC-BY-4.0
+    notes: "Technical preprint describing this software; not peer reviewed."
