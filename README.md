@@ -6,6 +6,14 @@ Versão arquivada e citável: [DOI 10.6084/m9.figshare.34702281](https://doi.org
 
 Roteiro interativo para a cimentação adesiva de lentes de contato dentais, com cronômetro por etapa, marcação por dente, protocolo editável e registro para copiar.
 
+## Documentação técnica e citação / Technical documentation and citation
+
+- **Página oficial / Official project page:** [Acessar / Open](https://www.lentedecontatodental.poa.br/checklist-cimentacao/)
+- **Preprint técnico / Technical preprint (Zenodo):** [DOI 10.5281/zenodo.25636531](https://doi.org/10.5281/zenodo.25636531)
+- **Software arquivado / Archived software (Figshare):** [DOI 10.6084/m9.figshare.34702281](https://doi.org/10.6084/m9.figshare.34702281)
+
+Use o DOI do software para citar o programa e o DOI do preprint para citar seu texto descritivo. O preprint está em acesso aberto (CC BY 4.0), não foi revisado por pares e não demonstra validação clínica.
+
 ## Aviso importante
 
 Os tempos, materiais e concentrações que vêm de fábrica são **valores de partida gerais**, reunidos para dar uma estrutura de uso. **Não são um protocolo clínico validado** e não foram testados em estudo. Revise cada etapa com o seu protocolo e com as instruções dos fabricantes antes de usar em paciente. O programa não substitui o julgamento clínico.
