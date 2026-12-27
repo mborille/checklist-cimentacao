@@ -1,0 +1,50 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "Checklist de Cimentação Adesiva com Cronômetro",
+  "identifier": "https://doi.org/10.6084/m9.figshare.34702281",
+  "description": "Roteiro de cimentação adesiva de lentes de contato dentais com cronômetro por etapa, em um único arquivo HTML que funciona sem internet.",
+  "codeRepository": "https://github.com/mborille/checklist-cimentacao",
+  "url": "https://www.lentedecontatodental.poa.br/checklist-cimentacao/",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0000-5422-207X",
+      "givenName": "Marcelo Barboza",
+      "familyName": "Borille"
+    }
+  ],
+  "datePublished": "2026-10-19",
+  "version": "0.1.0",
+  "programmingLanguage": [
+    "JavaScript"
+  ],
+  "runtimePlatform": "Web browser",
+  "keywords": [
+    "cimentação adesiva",
+    "lentes de contato dentais",
+    "checklist clínico",
+    "cronômetro"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://doi.org/10.5281/zenodo.25636531",
+    "identifier": "https://doi.org/10.5281/zenodo.25636531",
+    "name": "Checklist de Cimentação: a configurable, local-first timer and workflow log for adhesive cementation",
+    "url": "https://doi.org/10.5281/zenodo.25636531",
+    "description": "Technical preprint describing this software; not peer reviewed.",
+    "author": [
+      {
+        "@type": "Person",
+        "@id": "https://orcid.org/0009-0000-5422-207X",
+        "givenName": "Marcelo Barboza",
+        "familyName": "Borille"
+      }
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "relatedLink": [
+    "https://www.lentedecontatodental.poa.br/checklist-cimentacao/"
+  ]
+}
